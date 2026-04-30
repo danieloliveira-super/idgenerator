@@ -1,0 +1,228 @@
+/* Reset and basic styles */
+html, body {
+  height: 100%;           /* Ensure the html and body take up the full viewport height */
+  margin: 0;
+}
+
+body {
+  display: flex;          /* Use flexbox layout for the body */
+  flex-direction: column; /* Arrange children in a column */
+  min-height: 100vh;      /* Ensure the body takes up at least the full viewport height */
+
+}
+
+main {
+  flex: 1;                /* Make the main content area take up the remaining space */
+}
+
+/* Style for the header */
+header {
+  background-color: #FD0104;
+  color: #fff;
+  padding: 9px 15px;     /* cleaner spacing */
+  display: flex;
+  align-items: center;
+}
+
+/* Style for the h1 element inside the header */
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+  white-space: nowrap;  /* keep the text on one row */
+}
+
+/* Main content styles */
+main {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+/* Section styles */
+section {
+  margin-bottom: 20px;
+}
+
+section h2 {
+  font-size: 1.5rem;
+  border-bottom: 2px solid #333;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+section p {
+  margin-top: 0;
+}
+
+/* ID Generator form styles */
+#generator {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+#idGeneratorForm {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+select,
+button {
+  font-size: 1rem;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Generated ID display styles */
+#generatedID {
+  background-color: ##fef4f4;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+#generatedID p {
+  margin: 0;
+}
+
+#generatedID strong {
+  font-weight: normal;
+}
+
+/* Password Generator section styles */
+#password-generator {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+#generatedPassword {
+  background-color: ##fef4f4;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+#generatedPassword p {
+  margin: 0;
+}
+
+#generatedPassword strong {
+  font-weight: bold;
+}
+
+/* Copy button styles */
+.btn-copy {
+  background: none;
+  border: 1px solid #ddd;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.2s;
+  margin-left: 8px;
+  display: inline-block;
+  text-align: center;
+  min-width: 32px;
+}
+
+.btn-copy:hover {
+  background-color: #f0f0f0;
+  border-color: #999;
+}
+
+.btn-copy:active {
+  background-color: #e0e0e0;
+}
+
+.btn-copy.copied {
+  color: #28a745;
+  border-color: #28a745;
+}
+
+/* Copy cell in table */
+.copy-cell {
+  text-align: center;
+  padding: 8px !important;
+}
+
+/* Footer styles */
+footer {
+  background-color: #333;  /* Custom background color */
+  color: #f8f9fa;          /* Custom text color */
+  text-align: center;      /* Center text alignment */
+  padding: 0 rem 0;       /* Reduced padding around the footer */
+  font-size: 1rem;     /* Optional: Make the text slightly smaller */
+  width: 100%;             /* Ensure the footer takes full width */
+  box-sizing: border-box;  /* Include padding in the total width */
+}
+/* Wrapper for logo + text */
+.header-with-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+/* Logo size */
+.header-with-logo .logo {
+  width: 28px;
+  height: auto;
+}
+
+/* Override Bootstrap primary buttons to red #FD0104 */
+/* Make all buttons red and override Bootstrap */
+button,
+button.btn,
+button.btn-primary {
+  background-color: #FD0104 !important;  /* Red background */
+  border-color: #FD0104 !important;      /* Red border */
+  color: #fff !important;                /* White text */
+  cursor: pointer;
+}
+
+/* Hover effect: slightly darker red */
+button:hover,
+button.btn:hover,
+button.btn-primary:hover {
+  background-color: #e60003 !important;
+  border-color: #e60003 !important;
+}
+
+/* Remove blue focus glow */
+button:focus,
+button.btn:focus,
+button.btn-primary:focus,
+button:active,
+button.btn:active,
+button.btn-primary:active,
+button:focus-visible {
+  outline: none !important;
+  box-shadow: 0 0 5px #FD0104 !important; /* Optional: small red glow */
+}
+
+/* Centered logo under header */
+.centered-logo {
+  text-align: center;
+  margin: 20px 0; /* space above and below logo */
+}
+
+.centered-logo img {
+  max-width: 300px;   /* adjust size */
+  width: 100%;
+  height: auto;
+  display: inline-block;
+  filter: drop-shadow(1px 1px 2px rgba(0, 0, 0, 0.3)); /* optional shadow */
+}
