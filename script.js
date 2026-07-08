@@ -649,7 +649,7 @@ function generateCNP_Romania() {
   const genderChoice = genderOptions[Math.floor(Math.random() * genderOptions.length)];
   const gender = genderChoice.sex;
 
-  const birthYear = Math.floor(Math.random() * (1999 - 1930 + 1)) + 1930;
+  const birthYear = Math.floor(Math.random() * (1939 - 1900 + 1)) + 1900;
   const year = birthYear % 100;
   const birthCentury = 1900;
 
